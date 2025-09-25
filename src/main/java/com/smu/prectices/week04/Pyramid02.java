@@ -103,9 +103,16 @@ public class Pyramid02 {
 
     //(2)하단 Tree Logic
         for(int i=rows-1;i>=1;i--) {
-          //blank 출력
-
-          //* 출력
+          //blank 출력(1부터 시작, rows-i)
+          for(int j=1;j<=rows-1;j++){
+            System.out.print(" ");
+          }
+          //* 출력 (2*i-1 갯수만큼 출력)
+          for(int k=1;k<=2*i-1;k++){
+            System.out.print("*");
+          }
+          System.out.println();//줄바꿈
         }
+        sc.close(); //반드시 사용한 object를
   }
 }
