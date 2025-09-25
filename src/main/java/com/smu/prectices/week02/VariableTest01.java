@@ -2,7 +2,6 @@ package com.smu.prectices.week02;
 
 public class VariableTest01 {
   public static void main(String[] args) {
-    int
     System.out.println("Hello World");
   }
 }
