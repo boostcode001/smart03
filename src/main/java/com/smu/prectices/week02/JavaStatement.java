@@ -17,6 +17,9 @@ public class JavaStatement {
     for(type 초기값;조건식;증강값){}
 
     (2-2)while statement
+      -Infinite Loop(무한 반복)가 되지 않도록 코딩
+      -break문,continue문
+
 
     (2-2) Advanced for loop statement --> Object를 다룬다.
     for(type rv: object){}
@@ -27,6 +30,9 @@ public class JavaStatement {
     ==> rv = reference variable (참조+변수)
     { 통계학 }
     ==> random variable (확률 + 변수) : 1:1함수
+
+    (2-3) forEach()
+    -java 8(LTS)
      */
 
     /*
@@ -34,6 +40,8 @@ public class JavaStatement {
     (1) for ~ of ~ : []
 
     (2) for ~ in ~ : object
+
+    (3) forEach() : Java와 다르다...
 
     {python}
     (1) for rv in object :
